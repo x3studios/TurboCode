@@ -1,0 +1,11 @@
+{
+  "id": "YOUR_KAGGLE_USERNAME/turbocode-gpu",
+  "title": "TurboCode GPU",
+  "code_file": "turbocode_gpu.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_internet": "true",
+  "machine_shape": "NvidiaTeslaT4"
+}
