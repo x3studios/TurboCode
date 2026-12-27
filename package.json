@@ -12,7 +12,9 @@
     "doctor": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/doctor.ps1",
     "uninstall:local": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/full-uninstall.ps1",
     "check:source": "node scripts/check-source.cjs",
-    "test": "npm run check:source"
+    "test": "npm run check:source",
+    "restore:source": "node scripts/restore-source.cjs",
+    "preinstall": "node scripts/restore-source.cjs"
   },
   "dependencies": {
     "@monaco-editor/react": "^4.7.0",
@@ -37,15 +39,40 @@
   "build": {
     "appId": "dev.turbocode.desktop",
     "productName": "TurboCode",
-    "directories": { "output": "release" },
-    "files": ["dist/**/*", "electron/**/*", "package.json"],
+    "directories": {
+      "output": "release",
+      "app": "."
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "src/shared/**/*",
+      "package.json",
+      "node_modules/**/*"
+    ],
     "extraResources": [
-      { "from": "resources", "to": "resources" },
-      { "from": "docs", "to": "docs" },
-      { "from": "scripts", "to": "scripts" }
+      {
+        "from": "resources",
+        "to": "resources"
+      },
+      {
+        "from": "docs",
+        "to": "docs"
+      },
+      {
+        "from": "scripts",
+        "to": "scripts"
+      }
     ],
     "win": {
-      "target": [{ "target": "nsis", "arch": ["x64"] }],
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
       "artifactName": "TurboCode-Setup-${version}.${ext}"
     },
     "nsis": {
@@ -54,6 +81,8 @@
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
       "include": "build/installer.nsh"
-    }
+    },
+    "asar": true,
+    "npmRebuild": true
   }
 }
