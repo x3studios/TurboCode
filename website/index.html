@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="TurboCode is a desktop AI coding workspace that routes everyday coding to Oracle and demanding tasks to on-demand Kaggle GPU sessions.">
+  <title>TurboCode — One workspace. Two compute tiers.</title>
+  <link rel="icon" type="image/svg+xml" href="./turbocode.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="TurboCode home">
+      <img src="./turbocode.svg" alt="" width="34" height="34">
+      <span>Turbo<span class="brand-accent">Code</span></span>
+      <span class="version">0.3.0</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#features">Features</a><a href="#architecture">Architecture</a><a href="#models">Models</a><a href="#setup">Setup</a><a href="https://github.com/x3studios/TurboCode" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+    <a class="nav-cta" href="#setup">Get started <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> LOCAL-FIRST AI CODING WORKSPACE</div>
+        <h1>One workspace.<br><span class="gradient-text">Two compute tiers.</span></h1>
+        <p class="hero-lede">Code with a lightweight Oracle model that is ready when you are. Escalate the hard problems to a larger model on an on-demand Kaggle GPU session.</p>
+        <div class="hero-actions"><a class="button button-primary" href="https://github.com/x3studios/TurboCode/archive/refs/heads/main.zip">Download source <span>↓</span></a><a class="button button-quiet" href="#architecture">See how it works <span>→</span></a></div>
+        <div class="hero-meta"><span><i class="meta-icon">⌘</i> Desktop workspace</span><span><i class="meta-icon">◈</i> Model switching</span><span><i class="meta-icon">⌁</i> Review before edits</span></div>
+      </div>
+      <div class="app-window" aria-label="Illustrative TurboCode interface preview">
+        <div class="window-title"><div class="window-dots"><i></i><i></i><i></i></div><span>turbocode / workspace</span><span class="window-status"><b></b> ORACLE ONLINE</span></div>
+        <div class="mock-workspace">
+          <aside class="mock-rail"><span class="rail-logo">TC</span><span class="rail-icon active">⌂</span><span class="rail-icon">⌕</span><span class="rail-icon">⌘</span><span class="rail-icon">⑂</span><span class="rail-spacer"></span><span class="rail-icon">⚙</span></aside>
+          <aside class="mock-files"><div class="mock-label">EXPLORER</div><div class="tree-item selected">▾ <span>src</span></div><div class="tree-item indent">◇ App.tsx</div><div class="tree-item indent">◇ styles.css</div><div class="tree-item">▸ <span>electron</span></div><div class="tree-item">▸ <span>resources</span></div><div class="tree-item">▸ <span>scripts</span></div><div class="tree-item">◇ package.json</div><div class="tree-item">◇ README.md</div></aside>
+          <section class="mock-editor"><div class="editor-tab">◇ App.tsx <span>×</span></div><div class="code-lines"><div><em>01</em> <b>import</b> React <b>from</b> <strong>'react'</strong>;</div><div><em>02</em></div><div><em>03</em> <b>export default function</b> <span class="code-blue">App</span>() {</div><div><em>04</em> &nbsp; <b>const</b> [mode, setMode] = <span class="code-blue">useState</span>(<strong>'oracle'</strong>);</div><div><em>05</em></div><div><em>06</em> &nbsp; <b>return</b> (</div><div><em>07</em> &nbsp; &nbsp; <span class="code-purple">&lt;Workspace</span> mode={mode} <span class="code-purple">/&gt;</span></div><div><em>08</em> &nbsp; );</div><div><em>09</em> }</div></div><div class="mock-terminal"><div class="terminal-heading">TERMINAL <span>×</span></div><div><i>$</i> npm run dev</div><div class="terminal-muted">Starting TurboCode workspace...</div><div class="terminal-success">✓ Renderer ready · Oracle connected</div></div></section>
+          <aside class="mock-agent"><div class="agent-heading"><span>◈ AGENT</span><small>NEW TASK</small></div><div class="agent-pill"><span class="live-dot"></span> Oracle · Gemma 4 E4B</div><p class="agent-message">Add input validation to the project settings and cover the edge cases.</p><div class="agent-response"><b>Plan</b><span>01&nbsp; Inspect settings flow</span><span>02&nbsp; Add validation rules</span><span>03&nbsp; Write tests</span></div><div class="agent-stream"><span></span><span></span><span></span></div><div class="agent-input">Ask TurboCode anything… <b>↑</b></div></aside>
+        </div>
+        <div class="window-footer"><span>main</span><span>UTF-8</span><span>TypeScript</span><span class="footer-spacer"></span><span>Ln 12, Col 8</span><span>100%</span></div>
+      </div>
+    </section>
+
+    <section class="trust-row wrap"><span>BUILT AROUND A PRACTICAL WORKFLOW</span><div><b>01</b> Local-first</div><div><b>02</b> On-demand GPU</div><div><b>03</b> Human-approved changes</div><div><b>04</b> Open source friendly</div></section>
+
+    <section class="section wrap" id="features">
+      <div class="section-heading"><div class="eyebrow">THE WORKSPACE</div><h2>Everything around the code,<br><span class="muted-heading">in one place.</span></h2><p>TurboCode brings an AI agent into a real project workspace, with controls for reviewing changes instead of blindly applying them.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-wide"><div class="feature-top"><span class="feature-symbol">⌘</span><span class="feature-index">01 / EDIT</span></div><h3>A proper coding workspace</h3><p>Explore project files, edit in Monaco, search across the project, use autocomplete and keep a persistent terminal beside your code.</p><div class="mini-tabs"><span class="mini-tab active">App.tsx</span><span class="mini-tab">styles.css</span><span class="mini-tab">package.json</span></div><div class="mini-code"><i>const</i> project = <b>await</b> workspace.open(path);<br><i>return</i> agent.review(project);<br><span class="mini-code-fade">// inspect · edit · run · verify</span></div></article>
+        <article class="feature-card"><div class="feature-top"><span class="feature-symbol">◈</span><span class="feature-index">02 / AGENT</span></div><h3>Agent that works in steps</h3><p>Queue tasks, stream responses, inspect planned changes and keep control of what gets applied.</p><div class="task-list"><span><b>✓</b> Inspect project</span><span><b>◌</b> Implement validation</span><span><b>·</b> Run checks</span></div></article>
+        <article class="feature-card"><div class="feature-top"><span class="feature-symbol">⑂</span><span class="feature-index">03 / GIT</span></div><h3>Git without leaving the app</h3><p>Review diffs, stage files, create commits, switch branches and use remote operations from the workspace.</p><div class="git-visual"><span>main</span><i></i><span>feature/settings</span><b>+3 files</b></div></article>
+        <article class="feature-card feature-wide"><div class="feature-top"><span class="feature-symbol">⌁</span><span class="feature-index">04 / SAFETY</span></div><h3>Review changes before they land</h3><p>AI-generated edits are presented as diffs for approval. Stale edits are detected, backups are created for file writes, and multi-file application includes rollback handling.</p><div class="diff-visual"><div><span class="diff-line minus">− const timeout = 0;</span><span class="diff-line plus">+ const timeout = 5000;</span><span class="diff-line plus">+ if (timeout &lt; 0) throw new Error(...);</span></div><span class="diff-approve">REVIEW REQUIRED</span></div></article>
+      </div>
+    </section>
+
+    <section class="section architecture-section" id="architecture"><div class="wrap">
+      <div class="section-heading"><div class="eyebrow">TWO TIERS · ONE ROUTER</div><h2>Use the right model<br><span class="muted-heading">for the task.</span></h2><p>Keep routine coding on the always-on Oracle endpoint. Start a Kaggle session when a task benefits from more model capacity.</p></div>
+      <div class="architecture-grid">
+        <article class="tier-card oracle-card"><div class="tier-status"><span class="live-dot"></span> ALWAYS AVAILABLE*</div><div class="tier-heading"><span class="tier-icon">O</span><div><h3>Oracle</h3><small>Fast everyday coding</small></div></div><div class="tier-model">Gemma 4 E4B <span>QUALITY PRESET</span></div><div class="tier-model">Qwen 3.5 4B <span>SPEED PRESET</span></div><ul><li>Lightweight local inference endpoint</li><li>Quick questions and smaller code changes</li><li>Ollama-compatible API</li></ul><div class="tier-foot">*Available while your Oracle VM and model service are running.</div></article>
+        <div class="router-node"><div class="router-ring">↔</div><span>MODEL<br>ROUTER</span><small>switch on demand</small></div>
+        <article class="tier-card kaggle-card"><div class="tier-status gpu-status"><span class="live-dot"></span> ON DEMAND</div><div class="tier-heading"><span class="tier-icon">K</span><div><h3>Kaggle GPU</h3><small>Heavy coding sessions</small></div></div><div class="tier-model">Qwen3.6 35B-A3B <span>MOE / OVERALL</span></div><div class="tier-model">Qwen3.8 27B <span>DENSE / CODING</span></div><ul><li>Launch notebook when needed</li><li>Temporary model endpoint via tunnel</li><li>Stop the session when finished</li></ul><div class="tier-foot">GPU capacity, availability and session limits depend on Kaggle's current rules.</div></article>
+      </div>
+      <div class="architecture-note"><b>Important:</b> The model names are configurable presets. Actual model availability, quantisation, memory use, speed and context length must be checked against the selected model build and available GPU memory before launch.</div>
+    </div></section>
+
+    <section class="section wrap" id="models"><div class="section-heading"><div class="eyebrow">MODEL PRESETS</div><h2>Choose a model tier,<br><span class="muted-heading">not a new workflow.</span></h2><p>Switch models without leaving your project. Use these as starting presets and tune them to the builds you actually deploy.</p></div>
+      <div class="model-table"><div class="model-row model-head"><span>ENDPOINT</span><span>PRESET</span><span>ROLE</span><span>WHEN TO USE</span></div><div class="model-row"><span class="endpoint oracle-text">ORACLE</span><b>Gemma 4 E4B</b><span>Quality</span><span>Everyday coding conversations</span></div><div class="model-row"><span class="endpoint oracle-text">ORACLE</span><b>Qwen 3.5 4B</b><span>Speed</span><span>Quick questions and edits</span></div><div class="model-row"><span class="endpoint kaggle-text">KAGGLE</span><b>Qwen3.6 35B-A3B</b><span>MoE</span><span>Complex coding tasks</span></div><div class="model-row"><span class="endpoint kaggle-text">KAGGLE</span><b>Qwen3.8 27B</b><span>Dense</span><span>Large coding context</span></div><div class="model-row"><span class="endpoint kaggle-text">KAGGLE</span><b>Gemma 4 26B A4B</b><span>Quality</span><span>Higher-quality, slower runs</span></div></div>
+      <p class="fine-print">Preset labels are configuration guidance, not a promise of speed or benchmark results. Quantised file size is not the same as total runtime memory; leave room for context, KV cache and server overhead.</p>
+    </section>
+
+    <section class="section setup-section" id="setup"><div class="wrap setup-layout"><div class="setup-copy"><div class="eyebrow">GET STARTED</div><h2>Start on desktop.<br><span class="muted-heading">Scale when needed.</span></h2><p>Set up the desktop workspace first. Oracle and Kaggle are separate services and can be connected after the app is running.</p><div class="setup-links"><a href="https://github.com/x3studios/TurboCode/blob/main/README.md" target="_blank" rel="noreferrer">Project README <span>↗</span></a><a href="https://github.com/x3studios/TurboCode/blob/main/docs/SETUP-GUIDE.md" target="_blank" rel="noreferrer">Full setup tutorial <span>↗</span></a><a href="https://github.com/x3studios/TurboCode/blob/main/docs/UNINSTALL.md" target="_blank" rel="noreferrer">Uninstall guide <span>↗</span></a></div></div>
+      <div class="setup-card"><div class="setup-card-title"><span>WINDOWS · DEVELOPMENT</span><span class="step-count">3 STEPS</span></div><div class="setup-step"><b>01</b><div><strong>Install prerequisites</strong><p>Install Node.js 20 or newer and Git for Windows.</p></div></div><div class="setup-step"><b>02</b><div><strong>Install project dependencies</strong><div class="command"><code>npm install</code><button data-copy="npm install" aria-label="Copy npm install command">Copy</button></div></div></div><div class="setup-step"><b>03</b><div><strong>Run TurboCode</strong><div class="command"><code>npm run dev</code><button data-copy="npm run dev" aria-label="Copy npm run dev command">Copy</button></div></div></div><div class="setup-foot"><span class="warning-dot"></span> A packaged Windows installer is not included in this source release.</div></div>
+    </div></section>
+
+    <section class="faq-section wrap"><div class="faq-heading"><div class="eyebrow">GOOD TO KNOW</div><h2>Before you launch.</h2></div><div class="faq-list"><details><summary>Does Oracle really run 24/7?</summary><p>Only if your Oracle VM, Ollama service, network and account resources remain available. Monitor provider limits, costs and service health yourself.</p></details><details><summary>Does TurboCode keep a Kaggle GPU running all the time?</summary><p>No. Kaggle is an on-demand workflow. Launch a notebook for a temporary session and stop it when the work is complete. Runtime limits and availability can change.</p></details><details><summary>Do I need both services to use the editor?</summary><p>No. The local project workspace can be used independently. Connect Oracle for AI assistance; configure Kaggle when you need the larger-model tier.</p></details><details><summary>Are AI changes applied automatically?</summary><p>File changes are designed to be reviewed and approved. Review proposed diffs and terminal commands carefully before allowing an agent action.</p></details></div></section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#top"><img src="./turbocode.svg" alt="" width="28" height="28"><span>Turbo<span class="brand-accent">Code</span></span></a><span>Desktop AI coding workspace · Source release 0.3.0</span><a href="https://github.com/x3studios/TurboCode" target="_blank" rel="noreferrer">GitHub ↗</a><a href="#top">Back to top ↑</a></div></footer>
+  <div class="toast" role="status" aria-live="polite">Copied to clipboard</div>
+  <script src="./script.js"></script>
+</body>
+</html>
